@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://phillipwyant.com/sitemap.xml
+Host: https://phillipwyant.com

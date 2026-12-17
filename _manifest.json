@@ -1,0 +1,32 @@
+[
+  {
+    "page": "/",
+    "file": "index.html",
+    "bytes": 62386
+  },
+  {
+    "page": "cv",
+    "file": "cv.html",
+    "bytes": 45231
+  },
+  {
+    "page": "media",
+    "file": "media.html",
+    "bytes": 35687
+  },
+  {
+    "page": "news",
+    "file": "news.html",
+    "bytes": 27158
+  },
+  {
+    "page": "press",
+    "file": "press.html",
+    "bytes": 32013
+  },
+  {
+    "page": "lessons",
+    "file": "lessons.html",
+    "bytes": 33579
+  }
+]
